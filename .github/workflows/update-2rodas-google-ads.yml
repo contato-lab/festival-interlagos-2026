@@ -4,7 +4,7 @@ name: 2Rodas Club - Update Google Ads
 # Usa as mesmas credenciais da API do Google Ads do Festival. Grava 2rodas/google-ads-data.json.
 on:
   schedule:
-    - cron: '17 * * * *'      # a cada hora, no minuto 17
+    - cron: '2-59/10 * * * *'   # a cada 10 min
   workflow_dispatch:
 
 permissions:
