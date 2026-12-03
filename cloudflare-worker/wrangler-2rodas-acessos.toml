@@ -1,0 +1,13 @@
+name = "rodas-club-acessos"
+main = "worker-2rodas-acessos.js"
+compatibility_date = "2026-04-23"
+
+[[durable_objects.bindings]]
+name = "ACESSOS"
+class_name = "Acessos"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Acessos"]
+
+# Nenhuma chave: este repositorio e publico e o Worker nao usa segredo.
