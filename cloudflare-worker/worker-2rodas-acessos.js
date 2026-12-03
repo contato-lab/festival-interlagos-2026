@@ -83,25 +83,27 @@ export class Acessos extends DurableObject {
     this.vivos.set(x.s, { t, c: x.comprou || !!(a && a.c), p: x.p, uf: x.uf, cidade: x.cidade, lat: x.lat, lon: x.lon });
   }
 
-  async sessaoOk(s) {
-    if (!/^p[a-f0-9]{64}$/.test(s)) return false;
+  /* 'ok', 'sair' (sessão não vale) ou 'erro' (o servidor do painel não respondeu) */
+  async conferir(s) {
+    if (!/^p[a-f0-9]{64}$/.test(s)) return 'sair';
     const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)), id = [...new Uint8Array(b)].map(x => x.toString(16)).join('');
     const t = Date.now();
     for (const [k, v] of this.sessoes) if (v < t) this.sessoes.delete(k);
-    if (this.sessoes.has(id)) return true;
+    if (this.sessoes.has(id)) return 'ok';
     this.erros = (this.erros || []).filter(x => t - x < 600000);
-    if (this.erros.length > 30) return false;
-    let ok = false;
+    if (this.erros.length > 30) return 'erro';
+    let res = 'erro';
     try { // operação que não existe: o servidor só responde "sair" quando a sessão não vale
       const r = await fetch(PAINEL, { method: 'POST', body: JSON.stringify({ op: 'conferir', sessao: s }) });
-      const j = await r.json(); ok = !!j && j.sair !== true && /desconhecida/i.test(String(j.erro || ''));
-    } catch (e) { ok = false; }
-    if (ok) this.sessoes.set(id, t + 600000); else this.erros.push(t);
-    return ok;
+      const j = await r.json(); res = j.sair === true ? 'sair' : /desconhecida/i.test(String(j.erro || '')) ? 'ok' : 'erro';
+    } catch (e) { console.error('conferir sessao: ' + e); }
+    if (res === 'ok') this.sessoes.set(id, t + 600000); else this.erros.push(t);
+    return res;
   }
 
   async ler(sessao, ini, fim, teste) {
-    if (!teste && !(await this.sessaoOk(sessao))) return { ok: false, sair: true };
+    const c = teste ? 'ok' : await this.conferir(sessao);
+    if (c !== 'ok') return c === 'sair' ? { ok: false, sair: true } : { ok: false, erro: 'servidor' };
     const t = Date.now(), vivos = [...this.vivos.values()].filter(v => t - v.t <= VIVO_MS), onde = {}, paginas = {};
     for (const v of vivos) {
       const k = v.cidade + '|' + v.uf; onde[k] = onde[k] || { cidade: v.cidade, uf: v.uf, lat: v.lat, lon: v.lon, n: 0 }; onde[k].n++;
