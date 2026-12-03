@@ -1,0 +1,30 @@
+name: Deploy 2Rodas Club Acessos
+
+# Worker que conta os acessos do site do 2Rodas Club (agora no site e visitas por estado). Nenhuma chave nova.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cloudflare-worker/worker-2rodas-acessos.js'
+      - 'cloudflare-worker/wrangler-2rodas-acessos.toml'
+      - '.github/workflows/deploy-2rodas-acessos.yml'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Deploy Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          workingDirectory: cloudflare-worker
+          wranglerVersion: '3'
+          command: deploy --config wrangler-2rodas-acessos.toml
