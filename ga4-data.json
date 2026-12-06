@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-06T04:01:05.882763+00:00",
+  "updated_at": "2026-12-06T13:07:05.638026+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-06"
   },
   "totals": {
-    "sessions": 1926112,
-    "users": 1671815,
-    "new_users": 1299070,
-    "pageviews": 4340147,
-    "events": 10557516,
+    "sessions": 1926124,
+    "users": 1671827,
+    "new_users": 1299082,
+    "pageviews": 4340159,
+    "events": 10557553,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.03
+    "avg_bounce_rate": 59.2
   },
   "daily_series": [
     {
@@ -2768,14 +2768,25 @@
     },
     {
       "date": "2026-12-05",
-      "sessions": 38,
-      "users": 37,
-      "new_users": 34,
-      "pageviews": 39,
-      "events": 120,
+      "sessions": 44,
+      "users": 43,
+      "new_users": 40,
+      "pageviews": 45,
+      "events": 138,
       "conversions": 0.0,
-      "bounce_rate": 86.84,
-      "avg_session_s": 32.1
+      "bounce_rate": 88.64,
+      "avg_session_s": 27.7
+    },
+    {
+      "date": "2026-12-06",
+      "sessions": 6,
+      "users": 6,
+      "new_users": 6,
+      "pageviews": 6,
+      "events": 19,
+      "conversions": 0.0,
+      "bounce_rate": 100.0,
+      "avg_session_s": 0.5
     }
   ],
   "traffic_sources": [
@@ -2858,7 +2869,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2077086,
+      "pageviews": 2077097,
       "sessions": 1235297
     },
     {
@@ -3134,15 +3145,15 @@
       "Social Orgânico": 13
     },
     "2026-12-05": {
+      "Direto pelo Link": 9,
       "Social Orgânico": 8,
-      "Direto pelo Link": 6,
       "Busca Orgânica": 2
     }
   },
   "influencer_breakdown": [
     {
       "source": "perfilfestival",
-      "sessions": 790,
+      "sessions": 791,
       "conversions": 0,
       "tickets": {
         "Drive Pass": 6,
@@ -3181,9 +3192,9 @@
         "2026-11-01": 13,
         "2026-12-01": 13,
         "2026-10-30": 12,
+        "2026-12-05": 12,
         "2026-11-19": 11,
         "2026-12-02": 11,
-        "2026-12-05": 11,
         "2026-10-24": 10,
         "2026-10-25": 10,
         "2026-10-27": 10,
@@ -3680,12 +3691,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 255991,
+      "new_users": 255997,
       "sessions": 345693,
-      "pageviews": 779177,
+      "pageviews": 779183,
       "avg_session_s": 149.2,
       "engagement_rate": 48.91,
-      "event_count": 1952151
+      "event_count": 1952169
     },
     {
       "source": "google",
@@ -3710,12 +3721,12 @@
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 96366,
+      "new_users": 96367,
       "sessions": 136670,
-      "pageviews": 472108,
+      "pageviews": 472109,
       "avg_session_s": 164.2,
       "engagement_rate": 75.38,
-      "event_count": 1027682
+      "event_count": 1027685
     },
     {
       "source": "google",
@@ -3730,22 +3741,22 @@
     {
       "source": "tiktok",
       "medium": "paid",
-      "new_users": 53126,
+      "new_users": 53127,
       "sessions": 82859,
-      "pageviews": 120470,
+      "pageviews": 120471,
       "avg_session_s": 122.6,
       "engagement_rate": 41.73,
-      "event_count": 279551
+      "event_count": 279554
     },
     {
       "source": "Tiktok",
       "medium": "Tiktok+Ads",
-      "new_users": 48678,
+      "new_users": 48680,
       "sessions": 55891,
-      "pageviews": 102808,
+      "pageviews": 102810,
       "avg_session_s": 159.5,
       "engagement_rate": 28.22,
-      "event_count": 216344
+      "event_count": 216350
     },
     {
       "source": "programatica",
@@ -3880,12 +3891,12 @@
     {
       "source": "salesforce",
       "medium": "email",
-      "new_users": 9220,
+      "new_users": 9221,
       "sessions": 11649,
-      "pageviews": 21446,
+      "pageviews": 21447,
       "avg_session_s": 94.7,
       "engagement_rate": 54.0,
-      "event_count": 56681
+      "event_count": 56685
     },
     {
       "source": "instagram.com",
@@ -3990,12 +4001,12 @@
     {
       "source": "(data not available)",
       "medium": "(data not available)",
-      "new_users": 3387,
+      "new_users": 3388,
       "sessions": 3506,
-      "pageviews": 16094,
+      "pageviews": 16095,
       "avg_session_s": 286.5,
       "engagement_rate": 89.82,
-      "event_count": 35569
+      "event_count": 35572
     },
     {
       "source": "(not set)",
@@ -47249,6 +47260,17 @@
       "event_count": 51
     },
     {
+      "date": "2026-12-05",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 11,
+      "sessions": 12,
+      "pageviews": 13,
+      "eng_dur_s": 62.0,
+      "eng_sessions": 3,
+      "event_count": 39
+    },
+    {
       "date": "2026-03-31",
       "source": "lm.facebook.com",
       "medium": "referral",
@@ -48358,17 +48380,6 @@
       "eng_dur_s": 155.0,
       "eng_sessions": 2,
       "event_count": 56
-    },
-    {
-      "date": "2026-12-05",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 10,
-      "sessions": 11,
-      "pageviews": 12,
-      "eng_dur_s": 62.0,
-      "eng_sessions": 3,
-      "event_count": 36
     },
     {
       "date": "2026-04-03",
@@ -55034,6 +55045,17 @@
       "pageviews": 8,
       "eng_dur_s": 7.0,
       "eng_sessions": 1,
+      "event_count": 23
+    },
+    {
+      "date": "2026-12-05",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 6,
+      "sessions": 8,
+      "pageviews": 8,
+      "eng_dur_s": 6.0,
+      "eng_sessions": 0,
       "event_count": 23
     },
     {
@@ -66533,17 +66555,6 @@
     },
     {
       "date": "2026-12-05",
-      "source": "(direct)",
-      "medium": "(none)",
-      "new_users": 3,
-      "sessions": 5,
-      "pageviews": 5,
-      "eng_dur_s": 6.0,
-      "eng_sessions": 0,
-      "event_count": 14
-    },
-    {
-      "date": "2026-12-05",
       "source": "google",
       "medium": "cpc",
       "new_users": 3,
@@ -66563,6 +66574,17 @@
       "eng_dur_s": 11.0,
       "eng_sessions": 0,
       "event_count": 13
+    },
+    {
+      "date": "2026-12-06",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 3,
+      "sessions": 3,
+      "pageviews": 3,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 9
     },
     {
       "date": "2026-03-30",
@@ -74725,6 +74747,28 @@
       "eng_dur_s": 8.0,
       "eng_sessions": 2,
       "event_count": 8
+    },
+    {
+      "date": "2026-12-05",
+      "source": "tiktok",
+      "medium": "paid",
+      "new_users": 2,
+      "sessions": 2,
+      "pageviews": 2,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 6
+    },
+    {
+      "date": "2026-12-06",
+      "source": "Tiktok",
+      "medium": "Tiktok+Ads",
+      "new_users": 2,
+      "sessions": 2,
+      "pageviews": 2,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 6
     },
     {
       "date": "2026-03-30",
@@ -96629,6 +96673,17 @@
     },
     {
       "date": "2026-12-05",
+      "source": "(data not available)",
+      "medium": "(data not available)",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 3
+    },
+    {
+      "date": "2026-12-05",
       "source": "chatgpt.com",
       "medium": "ai-assistant",
       "new_users": 1,
@@ -96672,15 +96727,15 @@
       "event_count": 3
     },
     {
-      "date": "2026-12-05",
-      "source": "tiktok",
-      "medium": "paid",
+      "date": "2026-12-06",
+      "source": "salesforce",
+      "medium": "email",
       "new_users": 1,
       "sessions": 1,
       "pageviews": 1,
-      "eng_dur_s": 0.0,
+      "eng_dur_s": 2.0,
       "eng_sessions": 0,
-      "event_count": 3
+      "event_count": 4
     },
     {
       "date": "2026-03-30",
