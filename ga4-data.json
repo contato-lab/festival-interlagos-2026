@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-05T23:19:01.555768+00:00",
+  "updated_at": "2026-12-06T04:01:05.882763+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "totals": {
-    "sessions": 1926099,
-    "users": 1671802,
-    "new_users": 1299059,
-    "pageviews": 4340133,
-    "events": 10557474,
+    "sessions": 1926112,
+    "users": 1671815,
+    "new_users": 1299070,
+    "pageviews": 4340147,
+    "events": 10557516,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.05
+    "avg_bounce_rate": 59.03
   },
   "daily_series": [
     {
@@ -2768,14 +2768,14 @@
     },
     {
       "date": "2026-12-05",
-      "sessions": 25,
-      "users": 24,
-      "new_users": 23,
-      "pageviews": 25,
-      "events": 78,
+      "sessions": 38,
+      "users": 37,
+      "new_users": 34,
+      "pageviews": 39,
+      "events": 120,
       "conversions": 0.0,
-      "bounce_rate": 92.0,
-      "avg_session_s": 11.7
+      "bounce_rate": 86.84,
+      "avg_session_s": 32.1
     }
   ],
   "traffic_sources": [
@@ -2858,7 +2858,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2077074,
+      "pageviews": 2077086,
       "sessions": 1235297
     },
     {
@@ -2868,12 +2868,12 @@
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-auto",
-      "pageviews": 258061,
+      "pageviews": 258062,
       "sessions": 190889
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-moto",
-      "pageviews": 235789,
+      "pageviews": 235790,
       "sessions": 165576
     },
     {
@@ -2908,11 +2908,6 @@
     }
   ],
   "sessions_by_date": {
-    "2026-10-20": {
-      "Direto pelo Link": 68,
-      "Busca Orgânica": 43,
-      "Social Orgânico": 8
-    },
     "2026-10-21": {
       "Direto pelo Link": 47,
       "Busca Orgânica": 28,
@@ -3137,12 +3132,17 @@
       "Direto pelo Link": 47,
       "Busca Orgânica": 13,
       "Social Orgânico": 13
+    },
+    "2026-12-05": {
+      "Social Orgânico": 8,
+      "Direto pelo Link": 6,
+      "Busca Orgânica": 2
     }
   },
   "influencer_breakdown": [
     {
       "source": "perfilfestival",
-      "sessions": 795,
+      "sessions": 790,
       "conversions": 0,
       "tickets": {
         "Drive Pass": 6,
@@ -3168,7 +3168,6 @@
         "2026-10-23": 17,
         "2026-11-21": 17,
         "2026-11-29": 17,
-        "2026-10-20": 16,
         "2026-11-22": 16,
         "2026-11-27": 16,
         "2026-10-28": 15,
@@ -3184,6 +3183,7 @@
         "2026-10-30": 12,
         "2026-11-19": 11,
         "2026-12-02": 11,
+        "2026-12-05": 11,
         "2026-10-24": 10,
         "2026-10-25": 10,
         "2026-10-27": 10,
@@ -3199,7 +3199,7 @@
     },
     {
       "source": "Tiktok+Ads",
-      "sessions": 322,
+      "sessions": 324,
       "conversions": 0,
       "tickets": {},
       "daily": {
@@ -3217,9 +3217,9 @@
         "2026-11-08": 10,
         "2026-11-30": 10,
         "2026-11-25": 8,
+        "2026-12-05": 8,
         "2026-11-04": 7,
         "2026-11-07": 7,
-        "2026-10-20": 6,
         "2026-10-24": 6,
         "2026-10-25": 6,
         "2026-11-12": 6,
@@ -3253,7 +3253,7 @@
     },
     {
       "source": "email_jornada_marketing_retencao-suhai_cliente_ip96",
-      "sessions": 282,
+      "sessions": 278,
       "conversions": 0,
       "tickets": {},
       "daily": {
@@ -3277,7 +3277,6 @@
         "2026-11-13": 7,
         "2026-12-02": 7,
         "2026-11-14": 6,
-        "2026-10-20": 5,
         "2026-10-23": 5,
         "2026-10-25": 5,
         "2026-11-10": 5,
@@ -3300,24 +3299,25 @@
         "2026-11-15": 2,
         "2026-11-20": 2,
         "2026-11-25": 2,
-        "2026-12-03": 1
+        "2026-12-03": 1,
+        "2026-12-05": 1
       }
     },
     {
       "source": "email_jornada_marketing_renovacao-suhai_cliente_ip96",
-      "sessions": 42,
+      "sessions": 44,
       "conversions": 0,
       "tickets": {},
       "daily": {
         "2026-11-25": 6,
         "2026-12-04": 5,
         "2026-11-29": 3,
+        "2026-12-05": 3,
         "2026-10-28": 2,
         "2026-11-11": 2,
         "2026-11-19": 2,
         "2026-11-23": 2,
         "2026-12-03": 2,
-        "2026-10-20": 1,
         "2026-10-21": 1,
         "2026-10-24": 1,
         "2026-10-27": 1,
@@ -3654,14 +3654,15 @@
     {
       "source": "Vídeo Open",
       "campaign": "festival-2026_adsplay_video",
-      "sessions": 4,
+      "sessions": 5,
       "conversions": 0,
       "tickets": {},
       "daily": {
         "2026-10-29": 1,
         "2026-10-31": 1,
         "2026-11-14": 1,
-        "2026-12-01": 1
+        "2026-12-01": 1,
+        "2026-12-05": 1
       }
     },
     {
@@ -3679,12 +3680,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 255990,
+      "new_users": 255991,
       "sessions": 345693,
-      "pageviews": 779175,
+      "pageviews": 779177,
       "avg_session_s": 149.2,
       "engagement_rate": 48.91,
-      "event_count": 1952146
+      "event_count": 1952151
     },
     {
       "source": "google",
@@ -3709,42 +3710,42 @@
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 96362,
+      "new_users": 96366,
       "sessions": 136670,
-      "pageviews": 472102,
+      "pageviews": 472108,
       "avg_session_s": 164.2,
       "engagement_rate": 75.38,
-      "event_count": 1027665
+      "event_count": 1027682
     },
     {
       "source": "google",
       "medium": "organic",
-      "new_users": 70778,
+      "new_users": 70779,
       "sessions": 134236,
-      "pageviews": 413910,
+      "pageviews": 413911,
       "avg_session_s": 231.1,
       "engagement_rate": 63.95,
-      "event_count": 951785
+      "event_count": 951789
     },
     {
       "source": "tiktok",
       "medium": "paid",
-      "new_users": 53125,
+      "new_users": 53126,
       "sessions": 82859,
-      "pageviews": 120469,
+      "pageviews": 120470,
       "avg_session_s": 122.6,
       "engagement_rate": 41.73,
-      "event_count": 279548
+      "event_count": 279551
     },
     {
       "source": "Tiktok",
       "medium": "Tiktok+Ads",
-      "new_users": 48675,
+      "new_users": 48678,
       "sessions": 55891,
-      "pageviews": 102805,
+      "pageviews": 102808,
       "avg_session_s": 159.5,
       "engagement_rate": 28.22,
-      "event_count": 216335
+      "event_count": 216344
     },
     {
       "source": "programatica",
@@ -3879,12 +3880,12 @@
     {
       "source": "salesforce",
       "medium": "email",
-      "new_users": 9219,
+      "new_users": 9220,
       "sessions": 11649,
-      "pageviews": 21445,
+      "pageviews": 21446,
       "avg_session_s": 94.7,
       "engagement_rate": 54.0,
-      "event_count": 56677
+      "event_count": 56681
     },
     {
       "source": "instagram.com",
@@ -48359,6 +48360,17 @@
       "event_count": 56
     },
     {
+      "date": "2026-12-05",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 10,
+      "sessions": 11,
+      "pageviews": 12,
+      "eng_dur_s": 62.0,
+      "eng_sessions": 3,
+      "event_count": 36
+    },
+    {
       "date": "2026-04-03",
       "source": "l.instagram.com",
       "medium": "referral",
@@ -51030,6 +51042,17 @@
       "eng_dur_s": 40.0,
       "eng_sessions": 2,
       "event_count": 28
+    },
+    {
+      "date": "2026-12-05",
+      "source": "Tiktok",
+      "medium": "Tiktok+Ads",
+      "new_users": 8,
+      "sessions": 8,
+      "pageviews": 8,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 24
     },
     {
       "date": "2026-04-01",
@@ -55014,17 +55037,6 @@
       "event_count": 23
     },
     {
-      "date": "2026-12-05",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 6,
-      "sessions": 6,
-      "pageviews": 6,
-      "eng_dur_s": 53.0,
-      "eng_sessions": 1,
-      "event_count": 19
-    },
-    {
       "date": "2026-03-30",
       "source": "autodromodeinterlagos.prefeitura.sp.gov.br",
       "medium": "referral",
@@ -58059,17 +58071,6 @@
       "eng_dur_s": 706.0,
       "eng_sessions": 9,
       "event_count": 70
-    },
-    {
-      "date": "2026-12-05",
-      "source": "Tiktok",
-      "medium": "Tiktok+Ads",
-      "new_users": 5,
-      "sessions": 5,
-      "pageviews": 5,
-      "eng_dur_s": 0.0,
-      "eng_sessions": 0,
-      "event_count": 15
     },
     {
       "date": "2026-03-30",
@@ -66532,6 +66533,17 @@
     },
     {
       "date": "2026-12-05",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 3,
+      "sessions": 5,
+      "pageviews": 5,
+      "eng_dur_s": 6.0,
+      "eng_sessions": 0,
+      "event_count": 14
+    },
+    {
+      "date": "2026-12-05",
       "source": "google",
       "medium": "cpc",
       "new_users": 3,
@@ -66540,6 +66552,17 @@
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 9
+    },
+    {
+      "date": "2026-12-05",
+      "source": "salesforce",
+      "medium": "email",
+      "new_users": 3,
+      "sessions": 4,
+      "pageviews": 4,
+      "eng_dur_s": 11.0,
+      "eng_sessions": 0,
+      "event_count": 13
     },
     {
       "date": "2026-03-30",
@@ -74694,25 +74717,14 @@
     },
     {
       "date": "2026-12-05",
-      "source": "(direct)",
-      "medium": "(none)",
+      "source": "google",
+      "medium": "organic",
       "new_users": 2,
-      "sessions": 3,
-      "pageviews": 3,
-      "eng_dur_s": 6.0,
-      "eng_sessions": 0,
-      "event_count": 9
-    },
-    {
-      "date": "2026-12-05",
-      "source": "salesforce",
-      "medium": "email",
-      "new_users": 2,
-      "sessions": 3,
-      "pageviews": 3,
-      "eng_dur_s": 7.0,
-      "eng_sessions": 0,
-      "event_count": 9
+      "sessions": 2,
+      "pageviews": 2,
+      "eng_dur_s": 8.0,
+      "eng_sessions": 2,
+      "event_count": 8
     },
     {
       "date": "2026-03-30",
@@ -96639,17 +96651,6 @@
     },
     {
       "date": "2026-12-05",
-      "source": "google",
-      "medium": "organic",
-      "new_users": 1,
-      "sessions": 1,
-      "pageviews": 1,
-      "eng_dur_s": 4.0,
-      "eng_sessions": 1,
-      "event_count": 4
-    },
-    {
-      "date": "2026-12-05",
       "source": "interlagoscircuitinn.com.br",
       "medium": "referral",
       "new_users": 1,
@@ -96663,6 +96664,17 @@
       "date": "2026-12-05",
       "source": "programatica",
       "medium": "cpm",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 3
+    },
+    {
+      "date": "2026-12-05",
+      "source": "tiktok",
+      "medium": "paid",
       "new_users": 1,
       "sessions": 1,
       "pageviews": 1,
