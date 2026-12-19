@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19T06:28:28.163945+00:00",
+  "updated_at": "2026-12-19T12:38:54.104109+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-19"
   },
   "totals": {
-    "sessions": 1927654,
-    "users": 1673284,
-    "new_users": 1300272,
-    "pageviews": 4341932,
-    "events": 10562553,
+    "sessions": 1927656,
+    "users": 1673286,
+    "new_users": 1300274,
+    "pageviews": 4341934,
+    "events": 10562559,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.89
+    "avg_bounce_rate": 59.94
   },
   "daily_series": [
     {
@@ -2922,14 +2922,14 @@
     },
     {
       "date": "2026-12-19",
-      "sessions": 3,
-      "users": 3,
-      "new_users": 2,
-      "pageviews": 3,
-      "events": 9,
+      "sessions": 5,
+      "users": 5,
+      "new_users": 4,
+      "pageviews": 5,
+      "events": 15,
       "conversions": 0.0,
-      "bounce_rate": 66.67,
-      "avg_session_s": 15.0
+      "bounce_rate": 80.0,
+      "avg_session_s": 9.0
     }
   ],
   "traffic_sources": [
@@ -2950,12 +2950,12 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 184792,
+      "sessions": 184836,
       "conversions": 64.0
     },
     {
       "channel": "Referral",
-      "sessions": 179082,
+      "sessions": 179061,
       "conversions": 13887.0
     },
     {
@@ -2965,7 +2965,7 @@
     },
     {
       "channel": "Organic Search",
-      "sessions": 145328,
+      "sessions": 145274,
       "conversions": 580.0
     },
     {
@@ -2975,12 +2975,12 @@
     },
     {
       "channel": "Display",
-      "sessions": 44547,
+      "sessions": 44540,
       "conversions": 0.0
     },
     {
       "channel": "Email",
-      "sessions": 28402,
+      "sessions": 28397,
       "conversions": 17.0
     },
     {
@@ -2990,7 +2990,7 @@
     },
     {
       "channel": "Cross-network",
-      "sessions": 3516,
+      "sessions": 3513,
       "conversions": 0.0
     },
     {
@@ -3012,7 +3012,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2078784,
+      "pageviews": 2078786,
       "sessions": 1236036
     },
     {
@@ -3786,31 +3786,31 @@
     {
       "source": "ig",
       "medium": "paid",
-      "new_users": 188445,
+      "new_users": 188446,
       "sessions": 284333,
-      "pageviews": 515521,
+      "pageviews": 515522,
       "avg_session_s": 70.0,
       "engagement_rate": 32.13,
-      "event_count": 1226833
+      "event_count": 1226836
     },
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 97128,
-      "sessions": 138017,
-      "pageviews": 473348,
+      "new_users": 97129,
+      "sessions": 138067,
+      "pageviews": 473349,
       "avg_session_s": 162.9,
-      "engagement_rate": 74.95,
-      "event_count": 1031055
+      "engagement_rate": 74.89,
+      "event_count": 1031058
     },
     {
       "source": "google",
       "medium": "organic",
       "new_users": 70814,
-      "sessions": 134282,
+      "sessions": 134236,
       "pageviews": 413967,
-      "avg_session_s": 231.1,
-      "engagement_rate": 63.93,
+      "avg_session_s": 231.2,
+      "engagement_rate": 63.95,
       "event_count": 951968
     },
     {
@@ -3837,7 +3837,7 @@
       "source": "programatica",
       "medium": "cpm",
       "new_users": 41135,
-      "sessions": 44491,
+      "sessions": 44483,
       "pageviews": 55666,
       "avg_session_s": 62.0,
       "engagement_rate": 25.99,
@@ -4017,10 +4017,10 @@
       "source": "bing",
       "medium": "organic",
       "new_users": 4545,
-      "sessions": 8532,
+      "sessions": 8537,
       "pageviews": 28476,
-      "avg_session_s": 318.9,
-      "engagement_rate": 72.03,
+      "avg_session_s": 318.8,
+      "engagement_rate": 72.02,
       "event_count": 71293
     },
     {
@@ -4077,10 +4077,10 @@
       "source": "(data not available)",
       "medium": "(data not available)",
       "new_users": 3395,
-      "sessions": 3516,
+      "sessions": 3513,
       "pageviews": 16102,
-      "avg_session_s": 285.7,
-      "engagement_rate": 89.56,
+      "avg_session_s": 285.9,
+      "engagement_rate": 89.64,
       "event_count": 35593
     },
     {
@@ -67234,6 +67234,17 @@
       "event_count": 12
     },
     {
+      "date": "2026-12-19",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 3,
+      "sessions": 4,
+      "pageviews": 4,
+      "eng_dur_s": 6.0,
+      "eng_sessions": 1,
+      "event_count": 12
+    },
+    {
       "date": "2026-03-30",
       "source": "chatgpt.com",
       "medium": "(not set)",
@@ -75658,17 +75669,6 @@
       "eng_dur_s": 7.0,
       "eng_sessions": 1,
       "event_count": 10
-    },
-    {
-      "date": "2026-12-19",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 2,
-      "sessions": 3,
-      "pageviews": 3,
-      "eng_dur_s": 6.0,
-      "eng_sessions": 1,
-      "event_count": 9
     },
     {
       "date": "2026-03-30",
@@ -98235,6 +98235,17 @@
       "date": "2026-12-18",
       "source": "uolads",
       "medium": "awareness",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 3
+    },
+    {
+      "date": "2026-12-19",
+      "source": "ig",
+      "medium": "paid",
       "new_users": 1,
       "sessions": 1,
       "pageviews": 1,
