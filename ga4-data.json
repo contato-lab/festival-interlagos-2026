@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20T20:47:06.204485+00:00",
+  "updated_at": "2026-12-20T23:55:49.376279+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-20"
   },
   "totals": {
-    "sessions": 1927777,
-    "users": 1673399,
-    "new_users": 1300372,
-    "pageviews": 4342079,
-    "events": 10562962,
+    "sessions": 1927787,
+    "users": 1673407,
+    "new_users": 1300378,
+    "pageviews": 4342089,
+    "events": 10562989,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.93
+    "avg_bounce_rate": 59.96
   },
   "daily_series": [
     {
@@ -2933,14 +2933,14 @@
     },
     {
       "date": "2026-12-20",
-      "sessions": 39,
-      "users": 36,
-      "new_users": 30,
-      "pageviews": 51,
-      "events": 135,
+      "sessions": 49,
+      "users": 44,
+      "new_users": 36,
+      "pageviews": 61,
+      "events": 162,
       "conversions": 0.0,
-      "bounce_rate": 61.54,
-      "avg_session_s": 36.3
+      "bounce_rate": 67.35,
+      "avg_session_s": 29.2
     }
   ],
   "traffic_sources": [
@@ -3023,7 +3023,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2078923,
+      "pageviews": 2078932,
       "sessions": 1236036
     },
     {
@@ -3033,7 +3033,7 @@
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-auto",
-      "pageviews": 258097,
+      "pageviews": 258098,
       "sessions": 190889
     },
     {
@@ -3796,22 +3796,22 @@
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 97176,
+      "new_users": 97181,
       "sessions": 138190,
-      "pageviews": 473437,
+      "pageviews": 473445,
       "avg_session_s": 162.7,
       "engagement_rate": 74.82,
-      "event_count": 1031285
+      "event_count": 1031307
     },
     {
       "source": "google",
       "medium": "organic",
       "new_users": 70815,
       "sessions": 134236,
-      "pageviews": 413970,
+      "pageviews": 413971,
       "avg_session_s": 231.2,
       "engagement_rate": 63.95,
-      "event_count": 951976
+      "event_count": 951978
     },
     {
       "source": "tiktok",
@@ -3956,12 +3956,12 @@
     {
       "source": "Tiktok",
       "medium": "Tiktok Ads",
-      "new_users": 11074,
+      "new_users": 11075,
       "sessions": 11766,
-      "pageviews": 20753,
+      "pageviews": 20754,
       "avg_session_s": 244.0,
       "engagement_rate": 33.14,
-      "event_count": 43799
+      "event_count": 43802
     },
     {
       "source": "salesforce",
@@ -37831,6 +37831,17 @@
       "event_count": 164
     },
     {
+      "date": "2026-12-20",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 25,
+      "sessions": 35,
+      "pageviews": 45,
+      "eng_dur_s": 65.0,
+      "eng_sessions": 12,
+      "event_count": 115
+    },
+    {
       "date": "2026-03-31",
       "source": "instagram.com",
       "medium": "referral",
@@ -40183,17 +40194,6 @@
       "eng_dur_s": 108.0,
       "eng_sessions": 9,
       "event_count": 99
-    },
-    {
-      "date": "2026-12-20",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 20,
-      "sessions": 27,
-      "pageviews": 37,
-      "eng_dur_s": 56.0,
-      "eng_sessions": 11,
-      "event_count": 93
     },
     {
       "date": "2026-04-07",
@@ -98332,6 +98332,17 @@
     },
     {
       "date": "2026-12-20",
+      "source": "Tiktok",
+      "medium": "Tiktok Ads",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 3
+    },
+    {
+      "date": "2026-12-20",
       "source": "chatgpt.com",
       "medium": "ai-assistant",
       "new_users": 1,
@@ -98346,11 +98357,11 @@
       "source": "google",
       "medium": "organic",
       "new_users": 1,
-      "sessions": 1,
-      "pageviews": 1,
+      "sessions": 2,
+      "pageviews": 2,
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
-      "event_count": 3
+      "event_count": 5
     },
     {
       "date": "2026-12-20",
