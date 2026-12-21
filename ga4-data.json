@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-21T03:18:48.008666+00:00",
+  "updated_at": "2026-12-21T10:47:53.739844+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-21"
   },
   "totals": {
-    "sessions": 1927803,
-    "users": 1673421,
-    "new_users": 1300387,
-    "pageviews": 4342107,
-    "events": 10563037,
+    "sessions": 1927809,
+    "users": 1673426,
+    "new_users": 1300390,
+    "pageviews": 4342113,
+    "events": 10563054,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.95
+    "avg_bounce_rate": 59.91
   },
   "daily_series": [
     {
@@ -2933,14 +2933,25 @@
     },
     {
       "date": "2026-12-20",
-      "sessions": 65,
-      "users": 58,
-      "new_users": 45,
-      "pageviews": 79,
-      "events": 210,
+      "sessions": 69,
+      "users": 61,
+      "new_users": 47,
+      "pageviews": 83,
+      "events": 221,
       "conversions": 0.0,
-      "bounce_rate": 64.62,
-      "avg_session_s": 26.0
+      "bounce_rate": 65.22,
+      "avg_session_s": 25.2
+    },
+    {
+      "date": "2026-12-21",
+      "sessions": 2,
+      "users": 2,
+      "new_users": 1,
+      "pageviews": 2,
+      "events": 6,
+      "conversions": 0.0,
+      "bounce_rate": 50.0,
+      "avg_session_s": 5.8
     }
   ],
   "traffic_sources": [
@@ -3023,7 +3034,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2078950,
+      "pageviews": 2078956,
       "sessions": 1236036
     },
     {
@@ -3306,7 +3317,7 @@
   "influencer_breakdown": [
     {
       "source": "perfilfestival",
-      "sessions": 1731,
+      "sessions": 1735,
       "conversions": 0,
       "tickets": {
         "Drive Pass": 5,
@@ -3318,7 +3329,7 @@
         "2026-12-15": 66,
         "2026-11-08": 54,
         "2026-12-18": 54,
-        "2026-12-20": 48,
+        "2026-12-20": 52,
         "2026-12-19": 45,
         "2026-11-09": 41,
         "2026-11-11": 32,
@@ -3765,12 +3776,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 256219,
+      "new_users": 256220,
       "sessions": 345964,
-      "pageviews": 779451,
+      "pageviews": 779452,
       "avg_session_s": 149.1,
       "engagement_rate": 48.87,
-      "event_count": 1952996
+      "event_count": 1952999
     },
     {
       "source": "google",
@@ -3795,12 +3806,12 @@
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 97187,
+      "new_users": 97189,
       "sessions": 138190,
-      "pageviews": 473460,
+      "pageviews": 473465,
       "avg_session_s": 162.7,
       "engagement_rate": 74.82,
-      "event_count": 1031345
+      "event_count": 1031359
     },
     {
       "source": "google",
@@ -35421,6 +35432,17 @@
       "event_count": 105
     },
     {
+      "date": "2026-12-20",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 33,
+      "sessions": 52,
+      "pageviews": 64,
+      "eng_dur_s": 109.0,
+      "eng_sessions": 19,
+      "event_count": 164
+    },
+    {
       "date": "2026-04-10",
       "source": "an",
       "medium": "paid",
@@ -36079,17 +36101,6 @@
       "eng_dur_s": 1081.0,
       "eng_sessions": 20,
       "event_count": 164
-    },
-    {
-      "date": "2026-12-20",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 31,
-      "sessions": 48,
-      "pageviews": 60,
-      "eng_dur_s": 105.0,
-      "eng_sessions": 18,
-      "event_count": 153
     },
     {
       "date": "2026-04-13",
@@ -98407,6 +98418,17 @@
       "event_count": 3
     },
     {
+      "date": "2026-12-21",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 3
+    },
+    {
       "date": "2026-03-30",
       "source": "(not set)",
       "medium": "(not set)",
@@ -116236,6 +116258,17 @@
       "eng_dur_s": 52.0,
       "eng_sessions": 1,
       "event_count": 5
+    },
+    {
+      "date": "2026-12-21",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 0,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 2.0,
+      "eng_sessions": 1,
+      "event_count": 3
     }
   ]
 }
