@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T16:00:06.001226+00:00",
+  "updated_at": "2026-12-22T21:15:55.036518+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-22"
   },
   "totals": {
-    "sessions": 1927843,
-    "users": 1673456,
-    "new_users": 1300410,
-    "pageviews": 4342154,
-    "events": 10563167,
+    "sessions": 1927846,
+    "users": 1673459,
+    "new_users": 1300411,
+    "pageviews": 4342158,
+    "events": 10563177,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 60.13
+    "avg_bounce_rate": 60.08
   },
   "daily_series": [
     {
@@ -2955,14 +2955,14 @@
     },
     {
       "date": "2026-12-22",
-      "sessions": 4,
-      "users": 3,
-      "new_users": 1,
-      "pageviews": 3,
-      "events": 10,
+      "sessions": 7,
+      "users": 6,
+      "new_users": 2,
+      "pageviews": 7,
+      "events": 20,
       "conversions": 0.0,
-      "bounce_rate": 100.0,
-      "avg_session_s": 1.3
+      "bounce_rate": 85.71,
+      "avg_session_s": 16.0
     }
   ],
   "traffic_sources": [
@@ -3045,7 +3045,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2078990,
+      "pageviews": 2078991,
       "sessions": 1236036
     },
     {
@@ -3055,12 +3055,12 @@
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-auto",
-      "pageviews": 258102,
+      "pageviews": 258104,
       "sessions": 190889
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-moto",
-      "pageviews": 235810,
+      "pageviews": 235811,
       "sessions": 165576
     },
     {
@@ -3786,12 +3786,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 256225,
+      "new_users": 256226,
       "sessions": 345964,
-      "pageviews": 779466,
+      "pageviews": 779469,
       "avg_session_s": 149.1,
       "engagement_rate": 48.87,
-      "event_count": 1953038
+      "event_count": 1953046
     },
     {
       "source": "google",
@@ -3918,10 +3918,10 @@
       "medium": "referral",
       "new_users": 19899,
       "sessions": 35182,
-      "pageviews": 53689,
+      "pageviews": 53690,
       "avg_session_s": 295.0,
       "engagement_rate": 64.88,
-      "event_count": 183949
+      "event_count": 183951
     },
     {
       "source": "ingressosauto.festivalinterlagos.com.br",
@@ -98484,6 +98484,17 @@
     },
     {
       "date": "2026-12-22",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 1,
+      "sessions": 5,
+      "pageviews": 5,
+      "eng_dur_s": 44.0,
+      "eng_sessions": 1,
+      "event_count": 15
+    },
+    {
+      "date": "2026-12-22",
       "source": "google",
       "medium": "organic",
       "new_users": 1,
@@ -116337,14 +116348,14 @@
     },
     {
       "date": "2026-12-22",
-      "source": "(direct)",
-      "medium": "(none)",
+      "source": "ingressosmoto.festivalinterlagos.com.br",
+      "medium": "referral",
       "new_users": 0,
-      "sessions": 3,
-      "pageviews": 2,
-      "eng_dur_s": 5.0,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
       "eng_sessions": 0,
-      "event_count": 7
+      "event_count": 2
     }
   ]
 }
