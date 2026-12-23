@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-23T15:05:30.217300+00:00",
+  "updated_at": "2026-12-23T20:35:31.521312+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-23"
   },
   "totals": {
-    "sessions": 1927848,
-    "users": 1673461,
-    "new_users": 1300413,
-    "pageviews": 4342162,
-    "events": 10563187,
+    "sessions": 1927852,
+    "users": 1673465,
+    "new_users": 1300416,
+    "pageviews": 4342170,
+    "events": 10563211,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.86
+    "avg_bounce_rate": 59.93
   },
   "daily_series": [
     {
@@ -2966,14 +2966,14 @@
     },
     {
       "date": "2026-12-23",
-      "sessions": 1,
-      "users": 1,
-      "new_users": 1,
-      "pageviews": 3,
-      "events": 7,
+      "sessions": 5,
+      "users": 5,
+      "new_users": 4,
+      "pageviews": 11,
+      "events": 31,
       "conversions": 0.0,
-      "bounce_rate": 0.0,
-      "avg_session_s": 34.5
+      "bounce_rate": 20.0,
+      "avg_session_s": 208.6
     }
   ],
   "traffic_sources": [
@@ -3056,7 +3056,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2078992,
+      "pageviews": 2078993,
       "sessions": 1236036
     },
     {
@@ -3066,12 +3066,12 @@
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-auto",
-      "pageviews": 258106,
+      "pageviews": 258108,
       "sessions": 190889
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-moto",
-      "pageviews": 235811,
+      "pageviews": 235812,
       "sessions": 165576
     },
     {
@@ -3783,12 +3783,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 256228,
+      "new_users": 256230,
       "sessions": 345964,
-      "pageviews": 779473,
+      "pageviews": 779477,
       "avg_session_s": 149.1,
       "engagement_rate": 48.87,
-      "event_count": 1953056
+      "event_count": 1953065
     },
     {
       "source": "google",
@@ -3823,12 +3823,12 @@
     {
       "source": "google",
       "medium": "organic",
-      "new_users": 70818,
+      "new_users": 70819,
       "sessions": 134236,
-      "pageviews": 413975,
+      "pageviews": 413979,
       "avg_session_s": 231.2,
       "engagement_rate": 63.95,
-      "event_count": 951991
+      "event_count": 952006
     },
     {
       "source": "tiktok",
@@ -67339,6 +67339,17 @@
       "event_count": 9
     },
     {
+      "date": "2026-12-23",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 3,
+      "sessions": 3,
+      "pageviews": 7,
+      "eng_dur_s": 27.0,
+      "eng_sessions": 2,
+      "event_count": 16
+    },
+    {
       "date": "2026-03-30",
       "source": "chatgpt.com",
       "medium": "(not set)",
@@ -98503,14 +98514,14 @@
     },
     {
       "date": "2026-12-23",
-      "source": "(direct)",
-      "medium": "(none)",
+      "source": "google",
+      "medium": "organic",
       "new_users": 1,
-      "sessions": 1,
-      "pageviews": 3,
-      "eng_dur_s": 22.0,
-      "eng_sessions": 1,
-      "event_count": 7
+      "sessions": 2,
+      "pageviews": 4,
+      "eng_dur_s": 283.0,
+      "eng_sessions": 2,
+      "event_count": 15
     },
     {
       "date": "2026-03-30",
