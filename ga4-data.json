@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31T03:07:48.133019+00:00",
+  "updated_at": "2026-12-31T10:38:57.932088+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2026-12-31"
   },
   "totals": {
-    "sessions": 1928245,
-    "users": 1673846,
-    "new_users": 1300747,
-    "pageviews": 4342650,
-    "events": 10564565,
+    "sessions": 1928262,
+    "users": 1673862,
+    "new_users": 1300757,
+    "pageviews": 4342668,
+    "events": 10564615,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 59.94
+    "avg_bounce_rate": 60.08
   },
   "daily_series": [
     {
@@ -3043,14 +3043,25 @@
     },
     {
       "date": "2026-12-30",
-      "sessions": 42,
-      "users": 41,
-      "new_users": 37,
-      "pageviews": 46,
-      "events": 140,
+      "sessions": 58,
+      "users": 56,
+      "new_users": 46,
+      "pageviews": 63,
+      "events": 187,
       "conversions": 0.0,
-      "bounce_rate": 71.43,
-      "avg_session_s": 18.8
+      "bounce_rate": 70.69,
+      "avg_session_s": 21.2
+    },
+    {
+      "date": "2026-12-31",
+      "sessions": 1,
+      "users": 1,
+      "new_users": 1,
+      "pageviews": 1,
+      "events": 3,
+      "conversions": 0.0,
+      "bounce_rate": 100.0,
+      "avg_session_s": 0.0
     }
   ],
   "traffic_sources": [
@@ -3133,7 +3144,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2079416,
+      "pageviews": 2079431,
       "sessions": 1236530
     },
     {
@@ -3143,12 +3154,12 @@
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-auto",
-      "pageviews": 258124,
+      "pageviews": 258126,
       "sessions": 190889
     },
     {
       "page": "/event/suhai-festival-de-interlagos-2026-edicao-moto",
-      "pageviews": 235822,
+      "pageviews": 235823,
       "sessions": 165576
     },
     {
@@ -3404,15 +3415,15 @@
       "Social Orgânico": 6
     },
     "2026-12-30": {
-      "Direto pelo Link": 6,
-      "Social Orgânico": 4,
-      "Busca Orgânica": 3
+      "Direto pelo Link": 9,
+      "Busca Orgânica": 5,
+      "Social Orgânico": 4
     }
   },
   "influencer_breakdown": [
     {
       "source": "perfilfestival",
-      "sessions": 1689,
+      "sessions": 1699,
       "conversions": 0,
       "tickets": {
         "Drive Pass": 3,
@@ -3429,9 +3440,9 @@
         "2026-12-19": 45,
         "2026-12-28": 43,
         "2026-12-29": 40,
+        "2026-12-30": 37,
         "2026-11-17": 28,
         "2026-12-14": 28,
-        "2026-12-30": 27,
         "2026-11-15": 22,
         "2026-11-16": 22,
         "2026-11-28": 19,
@@ -3818,22 +3829,22 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 256277,
+      "new_users": 256279,
       "sessions": 346022,
-      "pageviews": 779567,
+      "pageviews": 779570,
       "avg_session_s": 149.1,
       "engagement_rate": 48.88,
-      "event_count": 1953308
+      "event_count": 1953317
     },
     {
       "source": "google",
       "medium": "cpc",
       "new_users": 203105,
       "sessions": 345360,
-      "pageviews": 1051932,
+      "pageviews": 1051933,
       "avg_session_s": 207.5,
       "engagement_rate": 64.84,
-      "event_count": 2426661
+      "event_count": 2426664
     },
     {
       "source": "ig",
@@ -3848,22 +3859,22 @@
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 97382,
+      "new_users": 97388,
       "sessions": 138208,
-      "pageviews": 473760,
+      "pageviews": 473772,
       "avg_session_s": 162.8,
       "engagement_rate": 74.87,
-      "event_count": 1032176
+      "event_count": 1032207
     },
     {
       "source": "google",
       "medium": "organic",
-      "new_users": 70830,
+      "new_users": 70832,
       "sessions": 134276,
-      "pageviews": 414001,
+      "pageviews": 414003,
       "avg_session_s": 231.1,
       "engagement_rate": 63.95,
-      "event_count": 952067
+      "event_count": 952074
     },
     {
       "source": "tiktok",
@@ -36728,6 +36739,17 @@
       "event_count": 177
     },
     {
+      "date": "2026-12-30",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 29,
+      "sessions": 37,
+      "pageviews": 41,
+      "eng_dur_s": 139.0,
+      "eng_sessions": 12,
+      "event_count": 120
+    },
+    {
       "date": "2026-04-17",
       "source": "ticketmaster.com.br",
       "medium": "referral",
@@ -38343,17 +38365,6 @@
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 72
-    },
-    {
-      "date": "2026-12-30",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 24,
-      "sessions": 27,
-      "pageviews": 30,
-      "eng_dur_s": 125.0,
-      "eng_sessions": 9,
-      "event_count": 92
     },
     {
       "date": "2026-05-01",
@@ -53415,6 +53426,17 @@
       "event_count": 31
     },
     {
+      "date": "2026-12-30",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 7,
+      "sessions": 8,
+      "pageviews": 9,
+      "eng_dur_s": 393.0,
+      "eng_sessions": 3,
+      "event_count": 28
+    },
+    {
       "date": "2026-03-31",
       "source": "auto.festivalinterlagos.com.br",
       "medium": "referral",
@@ -58869,17 +58891,6 @@
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 15
-    },
-    {
-      "date": "2026-12-30",
-      "source": "(direct)",
-      "medium": "(none)",
-      "new_users": 5,
-      "sessions": 5,
-      "pageviews": 6,
-      "eng_dur_s": 390.0,
-      "eng_sessions": 2,
-      "event_count": 19
     },
     {
       "date": "2026-03-30",
@@ -76128,6 +76139,17 @@
       "eng_dur_s": 10.0,
       "eng_sessions": 0,
       "event_count": 12
+    },
+    {
+      "date": "2026-12-30",
+      "source": "google",
+      "medium": "organic",
+      "new_users": 2,
+      "sessions": 4,
+      "pageviews": 4,
+      "eng_dur_s": 2.0,
+      "eng_sessions": 0,
+      "event_count": 11
     },
     {
       "date": "2026-03-30",
@@ -99087,6 +99109,17 @@
       "event_count": 3
     },
     {
+      "date": "2026-12-31",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 3
+    },
+    {
       "date": "2026-03-30",
       "source": "(not set)",
       "medium": "(not set)",
@@ -116953,13 +116986,13 @@
     {
       "date": "2026-12-30",
       "source": "google",
-      "medium": "organic",
+      "medium": "cpc",
       "new_users": 0,
-      "sessions": 2,
-      "pageviews": 2,
-      "eng_dur_s": 0.0,
-      "eng_sessions": 0,
-      "event_count": 4
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 6.0,
+      "eng_sessions": 1,
+      "event_count": 3
     }
   ]
 }
