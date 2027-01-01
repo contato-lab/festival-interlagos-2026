@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-01T11:56:52.137360+00:00",
+  "updated_at": "2027-01-01T19:21:20.921322+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2027-01-01"
   },
   "totals": {
-    "sessions": 1928376,
-    "users": 1673972,
-    "new_users": 1300842,
-    "pageviews": 4342802,
-    "events": 10564989,
+    "sessions": 1928385,
+    "users": 1673981,
+    "new_users": 1300846,
+    "pageviews": 4342812,
+    "events": 10565015,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 60.08
+    "avg_bounce_rate": 60.05
   },
   "daily_series": [
     {
@@ -3060,19 +3060,19 @@
       "pageviews": 126,
       "events": 353,
       "conversions": 0.0,
-      "bounce_rate": 70.75,
+      "bounce_rate": 67.92,
       "avg_session_s": 71.6
     },
     {
       "date": "2027-01-01",
-      "sessions": 9,
-      "users": 8,
-      "new_users": 5,
-      "pageviews": 9,
-      "events": 24,
+      "sessions": 18,
+      "users": 17,
+      "new_users": 9,
+      "pageviews": 19,
+      "events": 50,
       "conversions": 0.0,
-      "bounce_rate": 88.89,
-      "avg_session_s": 4.0
+      "bounce_rate": 83.33,
+      "avg_session_s": 7.8
     }
   ],
   "traffic_sources": [
@@ -3093,7 +3093,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 184880,
+      "sessions": 184836,
       "conversions": 64.0
     },
     {
@@ -3138,7 +3138,7 @@
     },
     {
       "channel": "AI Assistant",
-      "sessions": 2224,
+      "sessions": 2225,
       "conversions": 27.0
     },
     {
@@ -3155,7 +3155,7 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2079560,
+      "pageviews": 2079570,
       "sessions": 1236036
     },
     {
@@ -3839,12 +3839,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 256290,
+      "new_users": 256291,
       "sessions": 345964,
-      "pageviews": 779587,
+      "pageviews": 779590,
       "avg_session_s": 149.2,
       "engagement_rate": 48.87,
-      "event_count": 1953367
+      "event_count": 1953374
     },
     {
       "source": "google",
@@ -3861,20 +3861,20 @@
       "medium": "paid",
       "new_users": 188455,
       "sessions": 284333,
-      "pageviews": 515531,
+      "pageviews": 515532,
       "avg_session_s": 70.0,
       "engagement_rate": 32.13,
-      "event_count": 1226863
+      "event_count": 1226865
     },
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 97454,
-      "sessions": 138177,
-      "pageviews": 473876,
+      "new_users": 97455,
+      "sessions": 138153,
+      "pageviews": 473880,
       "avg_session_s": 162.9,
-      "engagement_rate": 74.97,
-      "event_count": 1032497
+      "engagement_rate": 74.91,
+      "event_count": 1032507
     },
     {
       "source": "google",
@@ -3883,28 +3883,28 @@
       "sessions": 134276,
       "pageviews": 414005,
       "avg_session_s": 231.1,
-      "engagement_rate": 63.95,
+      "engagement_rate": 64.03,
       "event_count": 952079
     },
     {
       "source": "tiktok",
       "medium": "paid",
       "new_users": 53139,
-      "sessions": 82859,
+      "sessions": 82867,
       "pageviews": 120483,
       "avg_session_s": 122.6,
-      "engagement_rate": 41.73,
+      "engagement_rate": 41.72,
       "event_count": 279590
     },
     {
       "source": "Tiktok",
       "medium": "Tiktok+Ads",
-      "new_users": 48827,
+      "new_users": 48828,
       "sessions": 55980,
-      "pageviews": 102957,
+      "pageviews": 102958,
       "avg_session_s": 159.3,
       "engagement_rate": 28.17,
-      "event_count": 216791
+      "event_count": 216794
     },
     {
       "source": "programatica",
@@ -4179,12 +4179,12 @@
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "new_users": 1511,
-      "sessions": 2175,
-      "pageviews": 4793,
-      "avg_session_s": 196.5,
-      "engagement_rate": 59.36,
-      "event_count": 12457
+      "new_users": 1512,
+      "sessions": 2176,
+      "pageviews": 4794,
+      "avg_session_s": 196.4,
+      "engagement_rate": 59.38,
+      "event_count": 12461
     },
     {
       "source": "direto",
@@ -28110,7 +28110,7 @@
       "sessions": 84,
       "pageviews": 98,
       "eng_dur_s": 229.0,
-      "eng_sessions": 25,
+      "eng_sessions": 28,
       "event_count": 275
     },
     {
@@ -62313,6 +62313,17 @@
       "event_count": 12
     },
     {
+      "date": "2027-01-01",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 4,
+      "sessions": 11,
+      "pageviews": 11,
+      "eng_dur_s": 2.0,
+      "eng_sessions": 1,
+      "event_count": 28
+    },
+    {
       "date": "2026-03-30",
       "source": "engage.cloud.microsoft",
       "medium": "referral",
@@ -67657,17 +67668,6 @@
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 9
-    },
-    {
-      "date": "2027-01-01",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 3,
-      "sessions": 7,
-      "pageviews": 7,
-      "eng_dur_s": 1.0,
-      "eng_sessions": 1,
-      "event_count": 18
     },
     {
       "date": "2026-03-30",
@@ -76215,6 +76215,17 @@
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 6
+    },
+    {
+      "date": "2027-01-01",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 2,
+      "sessions": 3,
+      "pageviews": 4,
+      "eng_dur_s": 36.0,
+      "eng_sessions": 1,
+      "event_count": 10
     },
     {
       "date": "2026-03-30",
@@ -99208,14 +99219,25 @@
     },
     {
       "date": "2027-01-01",
-      "source": "(direct)",
-      "medium": "(none)",
+      "source": "Tiktok",
+      "medium": "Tiktok+Ads",
       "new_users": 1,
       "sessions": 1,
       "pageviews": 1,
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 3
+    },
+    {
+      "date": "2027-01-01",
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
+      "new_users": 1,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 12.0,
+      "eng_sessions": 1,
+      "event_count": 4
     },
     {
       "date": "2027-01-01",
@@ -117102,6 +117124,17 @@
       "eng_dur_s": 6.0,
       "eng_sessions": 1,
       "event_count": 5
+    },
+    {
+      "date": "2027-01-01",
+      "source": "ig",
+      "medium": "paid",
+      "new_users": 0,
+      "sessions": 1,
+      "pageviews": 1,
+      "eng_dur_s": 0.0,
+      "eng_sessions": 0,
+      "event_count": 2
     }
   ]
 }
