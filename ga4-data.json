@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02T07:15:39.410083+00:00",
+  "updated_at": "2027-01-02T14:31:41.573984+00:00",
   "property_id": "378336436",
   "period": {
     "start": "2026-03-30",
     "end": "2027-01-02"
   },
   "totals": {
-    "sessions": 1928444,
-    "users": 1674038,
-    "new_users": 1300890,
-    "pageviews": 4342884,
-    "events": 10565205,
+    "sessions": 1928448,
+    "users": 1674042,
+    "new_users": 1300893,
+    "pageviews": 4342888,
+    "events": 10565217,
     "conversions": 19659.0,
     "pages_per_session": 2.25,
-    "avg_bounce_rate": 60.05
+    "avg_bounce_rate": 60.07
   },
   "daily_series": [
     {
@@ -3076,14 +3076,14 @@
     },
     {
       "date": "2027-01-02",
-      "sessions": 3,
-      "users": 3,
-      "new_users": 3,
-      "pageviews": 3,
-      "events": 11,
+      "sessions": 7,
+      "users": 7,
+      "new_users": 6,
+      "pageviews": 7,
+      "events": 23,
       "conversions": 0.0,
-      "bounce_rate": 66.67,
-      "avg_session_s": 538.9
+      "bounce_rate": 71.43,
+      "avg_session_s": 236.5
     }
   ],
   "traffic_sources": [
@@ -3104,7 +3104,7 @@
     },
     {
       "channel": "Unassigned",
-      "sessions": 184945,
+      "sessions": 185055,
       "conversions": 64.0
     },
     {
@@ -3166,8 +3166,8 @@
   "top_pages": [
     {
       "page": "/",
-      "pageviews": 2079640,
-      "sessions": 1236036
+      "pageviews": 2079644,
+      "sessions": 1236499
     },
     {
       "page": "/ingressos/",
@@ -3445,7 +3445,7 @@
   "influencer_breakdown": [
     {
       "source": "perfilfestival",
-      "sessions": 1792,
+      "sessions": 1793,
       "conversions": 0,
       "tickets": {
         "Drive Pass": 3,
@@ -3841,12 +3841,12 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "new_users": 256297,
+      "new_users": 256298,
       "sessions": 345964,
-      "pageviews": 779598,
+      "pageviews": 779599,
       "avg_session_s": 149.2,
       "engagement_rate": 48.87,
-      "event_count": 1953400
+      "event_count": 1953403
     },
     {
       "source": "google",
@@ -3871,12 +3871,12 @@
     {
       "source": "organico",
       "medium": "instagram",
-      "new_users": 97487,
-      "sessions": 138238,
-      "pageviews": 473934,
-      "avg_session_s": 162.8,
-      "engagement_rate": 74.87,
-      "event_count": 1032643
+      "new_users": 97489,
+      "sessions": 138374,
+      "pageviews": 473937,
+      "avg_session_s": 162.7,
+      "engagement_rate": 74.79,
+      "event_count": 1032652
     },
     {
       "source": "google",
@@ -4092,10 +4092,10 @@
       "source": "bing",
       "medium": "organic",
       "new_users": 4553,
-      "sessions": 8545,
+      "sessions": 8552,
       "pageviews": 28486,
-      "avg_session_s": 318.6,
-      "engagement_rate": 71.96,
+      "avg_session_s": 318.3,
+      "engagement_rate": 71.9,
       "event_count": 71328
     },
     {
@@ -67694,6 +67694,17 @@
       "event_count": 9
     },
     {
+      "date": "2027-01-02",
+      "source": "organico",
+      "medium": "instagram",
+      "new_users": 3,
+      "sessions": 4,
+      "pageviews": 4,
+      "eng_dur_s": 1.0,
+      "eng_sessions": 1,
+      "event_count": 12
+    },
+    {
       "date": "2026-03-30",
       "source": "chatgpt.com",
       "medium": "(not set)",
@@ -76250,6 +76261,17 @@
       "eng_dur_s": 0.0,
       "eng_sessions": 0,
       "event_count": 6
+    },
+    {
+      "date": "2027-01-02",
+      "source": "(direct)",
+      "medium": "(none)",
+      "new_users": 2,
+      "sessions": 2,
+      "pageviews": 2,
+      "eng_dur_s": 18.0,
+      "eng_sessions": 0,
+      "event_count": 7
     },
     {
       "date": "2026-03-30",
@@ -99276,17 +99298,6 @@
     },
     {
       "date": "2027-01-02",
-      "source": "(direct)",
-      "medium": "(none)",
-      "new_users": 1,
-      "sessions": 1,
-      "pageviews": 1,
-      "eng_dur_s": 18.0,
-      "eng_sessions": 0,
-      "event_count": 4
-    },
-    {
-      "date": "2027-01-02",
       "source": "google",
       "medium": "organic",
       "new_users": 1,
@@ -99295,17 +99306,6 @@
       "eng_dur_s": 45.0,
       "eng_sessions": 1,
       "event_count": 4
-    },
-    {
-      "date": "2027-01-02",
-      "source": "organico",
-      "medium": "instagram",
-      "new_users": 1,
-      "sessions": 1,
-      "pageviews": 1,
-      "eng_dur_s": 0.0,
-      "eng_sessions": 0,
-      "event_count": 3
     },
     {
       "date": "2026-03-30",
